@@ -1,6 +1,6 @@
 # License scope and third-party notices
 
-Gridbolt-owned application code is licensed under the [MIT License](LICENSE) (`MIT`).
+Gridbolt-owned application code is licensed under the [Apache License 2.0](LICENSE) (`Apache-2.0`).
 
 Third-party assets and dependencies remain under their upstream licenses:
 
@@ -11,8 +11,8 @@ Third-party assets and dependencies remain under their upstream licenses:
 | Rust and JavaScript dependencies | Each dependency retains its upstream license and copyright notices. Dependency manifests, lockfiles, and release notice archives identify the packages. |
 | Any other files carrying an explicit third-party header | Their upstream terms continue to apply. |
 
-Gridbolt's MIT License does not relicense third-party marks or imply endorsement by their owners. Keep required third-party notices when redistributing.
+Gridbolt's Apache-2.0 license does not relicense third-party marks or imply endorsement by their owners. Keep required third-party notices when redistributing.
 
 ## Historical versions
 
-Previously published tags under Apache-2.0 or AGPL-3.0-only retain the licenses that applied at the time of those releases.
+Previously published tags under MIT or AGPL-3.0-only retain the licenses that applied at the time of those releases.

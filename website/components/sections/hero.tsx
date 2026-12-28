@@ -14,7 +14,7 @@ export function Hero() {
         <div className="mx-auto max-w-4xl text-center">
           <p className="hero-rise mb-4 inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-0.5 rounded-md border border-rule bg-paper-2 px-3 py-1 font-mono text-xs text-ink-2 sm:flex-nowrap">
             <span className="inline-block size-1.5 shrink-0 rounded-full bg-signal" aria-hidden="true" />
-            <span className="whitespace-nowrap">MIT · v{PREVIEW.version} · macOS, Windows &amp; Linux</span>
+            <span className="whitespace-nowrap">Apache-2.0 · v{PREVIEW.version} · macOS, Windows &amp; Linux</span>
             <span className="hidden whitespace-nowrap sm:inline">· Zero accounts</span>
           </p>
           <h1 id="hero-title" className="hero-rise mx-auto max-w-4xl text-display font-medium text-balance text-ink">

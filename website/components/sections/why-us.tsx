@@ -17,18 +17,18 @@ export function WhyUs() {
     <SectionShell id="architecture" surface="paper" label="why-title">
       <Reveal className="grid gap-8 lg:grid-cols-2 lg:gap-16">
         <h2 id="why-title" className="text-section font-medium text-balance text-ink">
-          Engineered in Rust.<br />Streamed with Arrow.<br />MIT open source.
+          Engineered in Rust.<br />Streamed with Arrow.<br />Apache-2.0 open source.
         </h2>
         <div className="space-y-4 text-lead text-pretty text-ink-2">
           <p>
-            Native Rust and Apache Arrow replace Electron and JVM overhead — opening in 311 ms with zero tab paywalls, completely free under MIT.
+            Native Rust and Apache Arrow replace Electron and JVM overhead — opening in 311 ms with zero tab paywalls, completely free under Apache-2.0.
           </p>
           <div className="flex flex-wrap gap-3 pt-2">
             <Button href={`${GITHUB}/blob/main/docs/BENCHMARKS.md`} variant="secondary">
               Benchmark methodology
             </Button>
             <Button href="/license" variant="secondary">
-              MIT License
+              Apache-2.0 License
             </Button>
           </div>
         </div>

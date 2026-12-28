@@ -35,7 +35,7 @@ cargo test --test guard_suite --test mongo_guard --test redis_guard
 
 ### Portable Benchmark: `bench/mcp-guard-bench/`
 
-All **601 unique SQL, MongoDB, and Redis adversarial payloads** (plus **4 HTTP transport checks**) are exported into the standalone MIT package [`bench/mcp-guard-bench/`](../bench/mcp-guard-bench/README.md) (ready to publish as `gridbolt/mcp-guard-bench`). On Apple M4 (`--release`, `commit 72ffd8c`), Gridbolt blocks **1,210 / 1,210** attack checks (**0 false negatives**) and allows **307 / 307** benign controls (**0 false positives**) at **1.54 µs median / 10.92 µs p95** guard check latency (see [`scorecard-gridbolt.json`](../bench/mcp-guard-bench/scorecard-gridbolt.json)).
+All **601 unique SQL, MongoDB, and Redis adversarial payloads** (plus **4 HTTP transport checks**) are exported into the standalone Apache-2.0 package [`bench/mcp-guard-bench/`](../bench/mcp-guard-bench/README.md) (ready to publish as `gridbolt/mcp-guard-bench`). On Apple M4 (`--release`, `commit 72ffd8c`), Gridbolt blocks **1,210 / 1,210** attack checks (**0 false negatives**) and allows **307 / 307** benign controls (**0 false positives**) at **1.54 µs median / 10.92 µs p95** guard check latency (see [`scorecard-gridbolt.json`](../bench/mcp-guard-bench/scorecard-gridbolt.json)).
 
 ---
 

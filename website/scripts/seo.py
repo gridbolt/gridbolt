@@ -240,8 +240,8 @@ llms += """## Plain-English Summary (For Executives, VCs & Teams)
 One fast, free desktop app to view and manage 43 databases — while letting AI coding assistants safely read your data without risking accidental edits or leaks.
 
 - **Who it is for:** Software engineers, data teams, AI-assisted builders using Claude Code/Cursor/Codex/OpenCode, and engineering leaders who want visibility and hard guardrails without per-seat licensing fees.
-- **Why it stands out:** Replaces paid/tab-limited tools (TablePlus free tier limits to 2 tabs; $99+/device) and heavy Electron/JVM apps (DBeaver, Beekeeper Studio) with a single MIT-licensed Rust + Apache Arrow desktop binary — plus a tested fail-closed MCP firewall that blocks dangerous agent writes before they ever touch the database.
-- **Business model / license:** 100% free, MIT open source, zero CLA, zero required account, zero product telemetry.
+- **Why it stands out:** Replaces paid/tab-limited tools (TablePlus free tier limits to 2 tabs; $99+/device) and heavy Electron/JVM apps (DBeaver, Beekeeper Studio) with a single Apache-2.0-licensed Rust + Apache Arrow desktop binary — plus a tested fail-closed MCP firewall that blocks dangerous agent writes before they ever touch the database.
+- **Business model / license:** 100% free, Apache-2.0 open source, zero CLA, zero required account, zero product telemetry.
 
 ## Key Verified Benchmarks (Apple M4 · 16 GB · Reproducible in `bench/`)
 

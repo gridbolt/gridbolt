@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+### Changed
+- **Licensing**: Switched Gridbolt-owned application code (and `bench/mcp-guard-bench/`) to the **Apache License 2.0** (`Apache-2.0`), preserving historical release licenses on prior tags.
+
 ## 0.8.19 — 2026-12-22 (developer preview)
 
 ### Added

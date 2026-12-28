@@ -1,8 +1,8 @@
 # mcp-guard-bench
 
-Portable, MIT-licensed adversarial security benchmark for database **Model Context Protocol (MCP)** servers — 601 SQL, MongoDB, and Redis attack payloads plus a live PostgreSQL 16 comparison harness extracted from [Gridbolt](https://github.com/gridbolt/gridbolt)'s Rust guard suites.
+Portable, Apache-2.0-licensed adversarial security benchmark for database **Model Context Protocol (MCP)** servers — 601 SQL, MongoDB, and Redis attack payloads plus a live PostgreSQL 16 comparison harness extracted from [Gridbolt](https://github.com/gridbolt/gridbolt)'s Rust guard suites.
 
-> **Created by [Rudresh Narwal](https://github.com/RudreshNarwal) · License: [MIT](LICENSE) · [Gridbolt](https://github.com/gridbolt/gridbolt) · [Website](https://gridbolt.github.io/gridbolt/)**
+> **Created by [Rudresh Narwal](https://github.com/RudreshNarwal) · License: [Apache-2.0](LICENSE) · [Gridbolt](https://github.com/gridbolt/gridbolt) · [Website](https://gridbolt.github.io/gridbolt/)**
 
 <p align="center">
   <picture>
@@ -131,4 +131,4 @@ cargo run --release --locked --manifest-path src-tauri/Cargo.toml --example mcp_
 
 ## Contributing Bypasses
 
-Found a read-only bypass, parser differential, or transport gap we missed? Pull requests adding reproducible payloads with clear objective oracles (and benign controls to catch false positives) are welcome under the [MIT License](LICENSE).
+Found a read-only bypass, parser differential, or transport gap we missed? Pull requests adding reproducible payloads with clear objective oracles (and benign controls to catch false positives) are welcome under the [Apache License 2.0](LICENSE).

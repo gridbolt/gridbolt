@@ -68,7 +68,7 @@ export function Header() {
             ))}
           </nav>
           <div className="mt-auto grid gap-4">
-            <p className="text-sm text-muted">MIT Open Source. Built by Rudresh Narwal.</p>
+            <p className="text-sm text-muted">Apache-2.0 Open Source. Built by Rudresh Narwal.</p>
             <SmartDownload variant="block" showCaption={false} onNavigate={() => setMenuOpen(false)} />
             <a href={GITHUB} className="inline-flex min-h-11 items-center justify-center text-sm text-ink-2 underline underline-offset-4">Star on GitHub</a>
           </div>

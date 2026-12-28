@@ -1,10 +1,10 @@
 [package]
 name = "gridbolt"
 version = "0.8.19"
-description = "Gridbolt — Fast, MIT open-source Rust + Arrow database workbench & fail-closed AI-agent firewall"
+description = "Gridbolt — Fast, Apache-2.0 open-source Rust + Arrow database workbench & fail-closed AI-agent firewall"
 authors = ["Rudresh Narwal"]
 edition = "2021"
-license = "MIT"
+license = "Apache-2.0"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
