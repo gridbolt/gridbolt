@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Export bench/mcp-guard-bench as a clean, standalone MIT Git repository
+# Export bench/mcp-guard-bench as a clean, standalone Apache-2.0 Git repository
 # ready to push to https://github.com/gridbolt/mcp-guard-bench.
 #
 # Usage:

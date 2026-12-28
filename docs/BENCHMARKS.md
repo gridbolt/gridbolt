@@ -91,7 +91,7 @@ Internal validation of Gridbolt's real Rust `PgDriver`, `SqliteDriver`, and `Duc
 
 ## 4. `mcp-guard-bench` — Gridbolt Rust Guard Coverage & Overhead
 
-Standalone MIT regression suite [`bench/mcp-guard-bench/`](../bench/mcp-guard-bench/README.md) extracted from `src-tauri/tests/` (excludes DB round-trip, refreshed at `commit a113d12`):
+Standalone Apache-2.0 regression suite [`bench/mcp-guard-bench/`](../bench/mcp-guard-bench/README.md) extracted from `src-tauri/tests/` (excludes DB round-trip, refreshed at `commit a113d12`):
 
 | Guard Family | Unique Attacks | Dialect / Case Checks | False Neg | Benign Controls Allowed | False Pos | Median (µs) | p95 (µs) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |

@@ -1,6 +1,6 @@
 # Gridbolt Opt-In Worker (`gridbolt-optin`)
 
-Zero-cost, MIT-licensed Cloudflare Worker + D1 backend powering the un-gated `#updates` email opt-in form on `gridbolt.github.io/gridbolt/` (and later `gridbolt.dev`).
+Zero-cost, Apache-2.0-licensed Cloudflare Worker + D1 backend powering the un-gated `#updates` email opt-in form on `gridbolt.github.io/gridbolt/` (and later `gridbolt.dev`).
 
 - **Live endpoint:** `https://gridbolt-optin.ideolyst.com/subscribe`
 - **Health check:** `https://gridbolt-optin.ideolyst.com/health`

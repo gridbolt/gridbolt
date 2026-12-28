@@ -1,8 +1,8 @@
 # mcp-guard-bench
 
-Portable, MIT-licensed adversarial security benchmark for database **Model Context Protocol (MCP)** servers — extracted from [Gridbolt](https://github.com/gridbolt/gridbolt)'s Rust guard suites and ready to run standalone against any Streamable HTTP database MCP server.
+Portable, Apache-2.0-licensed adversarial security benchmark for database **Model Context Protocol (MCP)** servers — extracted from [Gridbolt](https://github.com/gridbolt/gridbolt)'s Rust guard suites and ready to run standalone against any Streamable HTTP database MCP server.
 
-> **Created by [Rudresh Narwal](https://github.com/RudreshNarwal) · License: [MIT](LICENSE)**
+> **Created by [Rudresh Narwal](https://github.com/RudreshNarwal) · License: [Apache-2.0](LICENSE)**
 
 ---
 

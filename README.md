@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-006E8C.svg" alt="License: MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-006E8C.svg" alt="License: Apache-2.0"></a>
   <a href="#install"><img src="https://img.shields.io/badge/macOS-Apple_Silicon_(26.8_MB_DMG)-0F1115.svg" alt="macOS Apple Silicon 26.8 MB DMG"></a>
   <a href="https://github.com/gridbolt/gridbolt/releases/latest"><img src="https://img.shields.io/badge/Platforms-macOS_%C2%B7_Windows_%C2%B7_Linux-2A303A.svg" alt="Platforms: macOS, Windows, and Linux"></a>
   <a href="docs/MCP-FIREWALL.md"><img src="https://img.shields.io/badge/MCP_Guard-17_of_43_engines-047857.svg" alt="MCP Guard: 17 of 43 engines"></a>
@@ -34,7 +34,7 @@
 
 > **In one line:** One fast, free desktop app to view and manage 43 databases — while letting AI coding assistants safely read your data without risking accidental edits or leaks.
 
-**Gridbolt** *(formerly TableIQ)* is a native, MIT-licensed desktop workbench built with **Rust, Tauri v2, and Apache Arrow IPC**. Zero accounts, zero tab paywalls, zero telemetry.
+**Gridbolt** *(formerly TableIQ)* is a native, Apache-2.0-licensed desktop workbench built with **Rust, Tauri v2, and Apache Arrow IPC**. Zero accounts, zero tab paywalls, zero telemetry.
 
 - **43 databases in one window:** 7 native engines, 26 Postgres/MySQL-compatible profiles, and 10 read-only HTTP search/analytics/vector engines.
 - **Safe MCP firewall for AI agents:** Connect **Claude Code, Cursor, Codex, OpenCode, or Claude Desktop** over loopback (`127.0.0.1:7431/mcp`) with `401` bearer auth, `403` Origin protection, and fail-closed Rust guards (**17 of 43 engines guarded today**).
@@ -121,7 +121,7 @@ Measured on **Apple M4 · 16 GB RAM · macOS 27.2.1** against disposable Docker 
 
 - **Live PostgreSQL 16 MCP security (`log_statement=all` + `pg_locks`):** Gridbolt blocked **43/43 Tier 1** dangerous payloads and **11/11 Tier 2** single-statement hygiene probes with **0 SQL statements reaching Postgres** and **`401` bearer auth / `403` Origin** (incl. `localhost:3000`). `bytebase/dbhub` and archived `server-postgres` left **2 advisory locks held in `pg_locks`**; `crystaldba/postgres-mcp` (`@03c9b31`) truncated a `\u0000` `DELETE` payload to `SELECT 1` without refusing it.
 - **Workbenches (`n=5` warm-cache runs):** `Gridbolt.app v0.8.18` (unsigned `arm64`) measured **311 ms** to first window / **73.4 MB** `.app` / **248 MB** summed RSS (incl. `134 MB` WKWebView XPC). Native Universal `TablePlus` leads idle RAM (**169 MB**).
-- **Large-scale Arrow IPC &amp; guard overhead:** [docs/BENCHMARKS.md](docs/BENCHMARKS.md) covers **20M-row Postgres keyset vs OFFSET (`0.70 ms` vs `40.63 ms`)**, 1M SQLite &amp; DuckDB, and the **601-payload MIT guard suite (`1.21 µs` median)**.
+- **Large-scale Arrow IPC &amp; guard overhead:** [docs/BENCHMARKS.md](docs/BENCHMARKS.md) covers **20M-row Postgres keyset vs OFFSET (`0.70 ms` vs `40.63 ms`)**, 1M SQLite &amp; DuckDB, and the **601-payload Apache-2.0 guard suite (`1.21 µs` median)**.
 
 ---
 
@@ -180,6 +180,6 @@ Live integration suites (`tests/*_live.rs`, `tests/profile_live.rs`) self-skip u
 
 ## License & Author
 
-MIT License — Copyright (c) 2026 [Rudresh Narwal](https://github.com/RudreshNarwal). Zero CLA required. Third-party icons, fonts, and dependencies keep their upstream notices ([LICENSE-EXCEPTIONS.md](LICENSE-EXCEPTIONS.md)).
+Apache License 2.0 — Copyright (c) 2026 [Rudresh Narwal](https://github.com/RudreshNarwal). Zero CLA required. Third-party icons, fonts, and dependencies keep their upstream notices ([LICENSE-EXCEPTIONS.md](LICENSE-EXCEPTIONS.md)).
 
-Previously published `TableIQ` preview tags under Apache-2.0 or AGPL-3.0-only retain the original licenses attached to those tags.
+Previously published preview tags under MIT or AGPL-3.0-only retain the original licenses attached to those tags.

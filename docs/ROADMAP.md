@@ -1,8 +1,8 @@
 # Gridbolt Roadmap
 
-_Updated December 2026 · Companion: [GTM.md](GTM.md) · License: MIT_
+_Updated December 2026 · Companion: [GTM.md](GTM.md) · License: Apache-2.0_
 
-Gridbolt is evolving from the `TableIQ v0.8.17` preview codebase into the fastest, safest **MIT open-source Rust + Apache Arrow database workbench & fail-closed AI-agent firewall** across macOS, Windows, and Linux.
+Gridbolt is evolving from the `TableIQ v0.8.17` preview codebase into the fastest, safest **Apache-2.0 open-source Rust + Apache Arrow database workbench & fail-closed AI-agent firewall** across macOS, Windows, and Linux.
 
 **Rule #1: Freeze adding new database engines.** Gridbolt already covers PostgreSQL, MySQL/MariaDB, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Turso/libSQL, Elasticsearch/OpenSearch, Meilisearch, Qdrant, ChromaDB, Weaviate, InfluxDB 3, rqlite, plus 15 verified wire-compatible profiles ([ENGINES.md](ENGINES.md)). Depth, UX, Agent Firewall, and proof win now.
 
@@ -11,7 +11,7 @@ Gridbolt is evolving from the `TableIQ v0.8.17` preview codebase into the fastes
 ## Phase 1A — Brand, License, Repo Cleanup & Website Reset _(DONE)_
 
 - [x] Select uncontested name **Gridbolt** (`gridbolt.dev`, `github.com/gridbolt/gridbolt` — clear on GitHub, npm, crates.io, PyPI, Homebrew, `.dev`/`.app`/`.io`, and web search; replaced pre-launch `Sqlward` after discovering `shygoly/sqlward` already owned `npm install sqlward` and `claude mcp add sqlward`).
-- [x] Switch license from `AGPL-3.0-only` → **MIT** (`Copyright (c) 2026 Rudresh Narwal`), remove CLA wall.
+- [x] Switch license from `AGPL-3.0-only` → permissive open source (`Apache-2.0`, `Copyright 2026 Rudresh Narwal`), remove CLA wall.
 - [x] Delete stale internal sprint logs, specs, site-plan drafts, ~50 MB of old QA screenshots, and ~32 MB of redundant videos/posters/OG copies.
 - [x] Authoritative cross-model-validated **Keyed Ward** icon (`1024`/`32`/monochrome `16`), all Tauri icons (`.icns`, `.ico`, PNGs), non-clipped `og-gridbolt.png` (`1280×640`) & `og.png` (`1200×630`) with exact `8 + 35 = 43` labeled engine chips.
 - [x] Write authoritative [GTM.md](GTM.md), [ROADMAP.md](ROADMAP.md), [MCP-FIREWALL.md](MCP-FIREWALL.md), [BENCHMARKS.md](BENCHMARKS.md), [docs/brand/README.md](brand/README.md), and new root [README.md](../README.md).
@@ -24,7 +24,7 @@ Gridbolt is evolving from the `TableIQ v0.8.17` preview codebase into the fastes
 - [x] Docker Linux (`.deb`, `.rpm`, `.AppImage`) & Windows (`.exe` NSIS) packaging merged via PR `#58` (`feat/windows-linux-installers`, `docs/PACKAGING.md`).
 - [x] Finish testing & merge `feat/windows-linux-installers` cleanly (`a4bf557`).
 - [x] Rename GitHub org & repo: `Table-IQ/Table-IQ` → **`gridbolt/gridbolt`**, upload Bolted-G avatar, set org bio/URL, and publish `gridbolt/.github/profile/README.md`.
-- [x] Atomically rename Cargo package (`gridbolt` / `gridbolt_lib`), npm package (`gridbolt`), Tauri bundle ID (`dev.gridbolt.app`), installer license (`MIT`), MCP server key (`gridbolt`), packaging workflows, and brand asset filenames (`src/assets/brand/gridbolt-*`).
+- [x] Atomically rename Cargo package (`gridbolt` / `gridbolt_lib`), npm package (`gridbolt`), Tauri bundle ID (`dev.gridbolt.app`), installer license (`Apache-2.0`), MCP server key (`gridbolt`), packaging workflows, and brand asset filenames (`src/assets/brand/gridbolt-*`).
 - [x] Add non-destructive config dir migration (`dev.sqlward.app` / `ai.rhobots.tableiq` → `dev.gridbolt.app`), 4-tier Keychain fallback chain (`dev.gridbolt.app` → `dev.sqlward.app` → `tableiq.ideolyst.com` → `ai.rhobots.tableiq`), and `gridbolt-theme` / `sqlward-theme` / `tableiq-theme` fallback so existing preview users keep saved connections, passwords, plugins, and theme seamlessly.
 - [x] Update `README.md`, `updates.rs`, `updates.ts`, and `MainShell.tsx` issue/release links to `gridbolt/gridbolt` *(keep `website/lib/site.ts` `SITE` on `tableiq.ideolyst.com` until the `gridbolt` GitHub Pages domain is wired in Phase 5)*.
 
@@ -56,7 +56,7 @@ Gridbolt is evolving from the `TableIQ v0.8.17` preview codebase into the fastes
 ## Phase 4 — Proof Artifacts & Benchmarks _(DONE)_
 
 - [x] Head-to-head desktop workbench benchmarks (`bench/compare_clients.py`, `bench/measure_window.swift`, `n=5` cold starts + WebKit XPC RAM delta + `.app` size) across **Gridbolt (`v0.8.18`)**, **Tabularis (`v0.37.0`)**, **TablePlus (`v27.3.2`)**, **DbGate (`v7.4.0`)**, **DBeaver (`v26.2.2`)**, and **Beekeeper Studio (`v6.3.5`)**, plus **20M-row Postgres (`big.sql`)**, 1M SQLite, and 1M DuckDB Arrow IPC paging (`gridbolt_bench.rs`), with real SVG charts in `docs/BENCHMARKS.md` and `README.md`.
-- [x] Standalone MIT package [`bench/mcp-guard-bench/`](../bench/mcp-guard-bench/README.md) (601 SQL/Mongo/Redis payloads, `1,210/1,210` checks, `0` FN/FP, `1.21 µs` median) **plus live 4-server Docker Postgres 16 benchmark (`v1.1`, `log_statement=all` + `pg_locks`)**: **Gridbolt 43/43 Tier 1 & 11/11 Tier 2 (`0` DB log lines, `401` auth, `403` localhost Origin)** vs `crystaldba/postgres-mcp` (`42/43` T1, NUL truncation), `bytebase/dbhub` (`40/43` T1, 2 advisory locks held), and archived `server-postgres` (`38/43` T1, 2 advisory locks held).
+- [x] Standalone Apache-2.0 package [`bench/mcp-guard-bench/`](../bench/mcp-guard-bench/README.md) (601 SQL/Mongo/Redis payloads, `1,210/1,210` checks, `0` FN/FP, `1.21 µs` median) **plus live 4-server Docker Postgres 16 benchmark (`v1.1`, `log_statement=all` + `pg_locks`)**: **Gridbolt 43/43 Tier 1 & 11/11 Tier 2 (`0` DB log lines, `401` auth, `403` localhost Origin)** vs `crystaldba/postgres-mcp` (`42/43` T1, NUL truncation), `bytebase/dbhub` (`40/43` T1, 2 advisory locks held), and archived `server-postgres` (`38/43` T1, 2 advisory locks held).
 - [x] Push `bench/mcp-guard-bench/` to standalone public repo [`gridbolt/mcp-guard-bench`](https://github.com/gridbolt/mcp-guard-bench).
 
 ---

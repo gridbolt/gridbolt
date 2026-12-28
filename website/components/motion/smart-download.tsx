@@ -53,7 +53,7 @@ function choose(d: Detected): PickResult {
     return {
       asset,
       label: "Download for Windows",
-      caption: `v${v} · Windows x64 ${asset.ext} (${asset.size}) · MIT, no account`,
+      caption: `v${v} · Windows x64 ${asset.ext} (${asset.size}) · Apache-2.0, no account`,
       href: asset.href,
       ariaLabel: `Download Gridbolt ${v} for Windows x64 (${asset.ext}, ${asset.size})`,
       isMobile: false,
@@ -88,7 +88,7 @@ function choose(d: Detected): PickResult {
     return {
       asset: null,
       label: "Get Gridbolt for desktop",
-      caption: "Desktop app for macOS, Windows & Linux · MIT, no account",
+      caption: "Desktop app for macOS, Windows & Linux · Apache-2.0, no account",
       href: pub("/#download"),
       ariaLabel: "Get Gridbolt for desktop — jump to macOS, Windows and Linux downloads",
       isMobile: true,
@@ -98,7 +98,7 @@ function choose(d: Detected): PickResult {
   return {
     asset: null,
     label: "Download Gridbolt",
-    caption: `v${v} · macOS, Windows & Linux · MIT, no account`,
+    caption: `v${v} · macOS, Windows & Linux · Apache-2.0, no account`,
     href: pub("/#download"),
     ariaLabel: `Download Gridbolt ${v} for macOS, Windows or Linux`,
     isMobile: false,

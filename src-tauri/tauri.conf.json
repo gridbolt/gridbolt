@@ -43,9 +43,9 @@
   "bundle": {
     "active": true,
     "category": "DeveloperTool",
-    "shortDescription": "Fast, MIT open-source Rust + Arrow database workbench & AI-agent firewall",
-    "longDescription": "Gridbolt is a fast, MIT open-source desktop database workbench for browsing tables, running SQL, reviewing staged edits, and safely exposing databases to AI coding agents over MCP across PostgreSQL, MySQL, SQLite, DuckDB, SQL Server, MongoDB, Redis, and more.",
-    "license": "MIT",
+    "shortDescription": "Fast, Apache-2.0 open-source Rust + Arrow database workbench & AI-agent firewall",
+    "longDescription": "Gridbolt is a fast, Apache-2.0 open-source desktop database workbench for browsing tables, running SQL, reviewing staged edits, and safely exposing databases to AI coding agents over MCP across PostgreSQL, MySQL, SQLite, DuckDB, SQL Server, MongoDB, Redis, and more.",
+    "license": "Apache-2.0",
     "licenseFile": "../LICENSE",
     "copyright": "Copyright (c) 2026 Rudresh Narwal",
     "macOS": {

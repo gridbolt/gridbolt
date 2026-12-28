@@ -22,7 +22,7 @@ export function FinalCta() {
           </h2>
           {/* Keep this availability <p> strictly first inside #download for seo.py llms.txt scraping. */}
           <p className="mt-4 max-w-[54ch] text-lead text-pretty text-ink-2">
-            Download Gridbolt free under the MIT License for macOS (Apple Silicon), Windows x64, and Linux x86_64. Zero accounts, zero telemetry, unlimited tabs and connections across 43 databases &amp; profiles.
+            Download Gridbolt free under the Apache License 2.0 for macOS (Apple Silicon), Windows x64, and Linux x86_64. Zero accounts, zero telemetry, unlimited tabs and connections across 43 databases &amp; profiles.
           </p>
           <p className="mt-4 text-sm text-muted">
             Latest build: v{PREVIEW.version} · {PLATFORM_STATUS}

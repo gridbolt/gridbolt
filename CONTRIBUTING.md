@@ -46,6 +46,6 @@ Never relax a guard check to make a test pass — investigate and document every
 
 ## License
 
-Gridbolt is licensed under the **[MIT License](LICENSE)** — **no CLA required**. By submitting a pull request, you agree that your contribution will be licensed under the same MIT License. Retain required third-party notices listed in [LICENSE-EXCEPTIONS.md](LICENSE-EXCEPTIONS.md).
+Gridbolt is licensed under the **[Apache License 2.0](LICENSE)** (`Apache-2.0`) — **no CLA required**. Under Section 5 of the Apache License 2.0, any contribution you intentionally submit for inclusion is licensed under Apache-2.0. Retain required third-party notices listed in [LICENSE-EXCEPTIONS.md](LICENSE-EXCEPTIONS.md).
 
 Please follow [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).

@@ -77,9 +77,9 @@ export const DEMOS = [
 
 export const TITLE = "Gridbolt | Multi-Database Workbench & AI-Agent Firewall";
 export const DESCRIPTION =
-  "MIT open-source Rust + Arrow workbench: PostgreSQL, MySQL, SQL Server, SQLite, DuckDB, MongoDB & Redis natively, 26 compatible products and 10 read-only HTTP engines. Fail-closed MCP guard on 17 engines.";
+  "Apache-2.0 open-source Rust + Arrow workbench: PostgreSQL, MySQL, SQL Server, SQLite, DuckDB, MongoDB & Redis natively, 26 compatible products and 10 read-only HTTP engines. Fail-closed MCP guard on 17 engines.";
 export const APP_LINE =
-  "Gridbolt is a fast, MIT open-source Rust and Apache Arrow database workbench covering PostgreSQL, MySQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, 26 compatible wire/cloud profiles and 10 read-only search/analytics/vector engines, with a fail-closed local MCP firewall for coding agents.";
+  "Gridbolt is a fast, Apache-2.0 open-source Rust and Apache Arrow database workbench covering PostgreSQL, MySQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, 26 compatible wire/cloud profiles and 10 read-only search/analytics/vector engines, with a fail-closed local MCP firewall for coding agents.";
 export const OG_ALT = "Gridbolt: Fast Rust + Arrow Database Workbench & AI-Agent Firewall across PostgreSQL, MySQL, SQLite, DuckDB, SQL Server, MongoDB, Redis, ClickHouse and 35 more.";
 
 export const NAV = [
@@ -94,8 +94,8 @@ export type Faq = { q: string; a: string; link?: { text: string; href: string } 
 
 // Exactly 7 questions used by both visible FAQ and FAQPage JSON-LD.
 export const FAQ: Faq[] = [
-  { q: "What is Gridbolt?", a: "Gridbolt is a fast, MIT open-source Rust and Apache Arrow database workbench. It supports PostgreSQL, MySQL, SQL Server, SQLite, DuckDB, MongoDB and Redis natively, plus 26 Postgres/MySQL-compatible products and 10 read-only HTTP analytics, search and vector engines. Its local MCP server lets coding agents query only shared connections through a fail-closed Rust guard." },
-  { q: "Is Gridbolt really free and MIT licensed?", a: "Yes. Gridbolt application code is MIT licensed with no CLA required, no tab limits, no engine paywalls and no device-count caps. Third-party fonts, icons and dependencies keep their upstream notices.", link: { text: "third-party notices", href: "/license#third-party" } },
+  { q: "What is Gridbolt?", a: "Gridbolt is a fast, Apache-2.0 open-source Rust and Apache Arrow database workbench. It supports PostgreSQL, MySQL, SQL Server, SQLite, DuckDB, MongoDB and Redis natively, plus 26 Postgres/MySQL-compatible products and 10 read-only HTTP analytics, search and vector engines. Its local MCP server lets coding agents query only shared connections through a fail-closed Rust guard." },
+  { q: "Is Gridbolt really free and Apache-2.0 licensed?", a: "Yes. Gridbolt application code is licensed under Apache License 2.0 (Apache-2.0) with an explicit patent grant, no CLA required, no tab limits, no engine paywalls and no device-count caps. Third-party fonts, icons and dependencies keep their upstream notices.", link: { text: "third-party notices", href: "/license#third-party" } },
   { q: "How does the AI-agent firewall protect my database?", a: "The loopback MCP server (127.0.0.1) verifies bearer tokens in constant time, rejects browser Origin headers against DNS rebinding, enforces explicit per-connection allowlists, and runs queries through fail-closed SQL, MongoDB and Redis guards paired with engine-native read-only transactions and DuckDB configuration locks. Agent access covers 17 of 43 engines today." },
   { q: "Which platforms are supported?", a: `Gridbolt v${PREVIEW.version} preview builds for Apple Silicon macOS (.dmg), Windows x64 (.exe, .msi), and Linux x86_64 (.deb, .rpm, .AppImage) are live on GitHub Releases. Signed Universal macOS releases ship in v0.9.0 via Access Labs Private Limited Developer ID.` },
   { q: "Does my data leave my machine?", a: "Gridbolt connects straight to your databases or through your SSH bastion, with zero required accounts or product telemetry and credentials stored in the OS keychain. When you invoke BYOK AI or an external coding agent via MCP, the context returned to that tool follows its configured model provider's policy. An optional, opt-out check queries api.github.com for new release versions with zero installation identity." },

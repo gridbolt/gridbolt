@@ -10,7 +10,7 @@ export function Footer() {
           <Link href="/" aria-label="Gridbolt home" className="inline-block"><BrandLogo /></Link>
           <p className="mt-4 max-w-sm text-pretty text-ink-2">Fast Rust + Apache Arrow database workbench &amp; fail-closed AI-agent firewall.</p>
           <p className="mt-6 text-sm text-muted">
-            Created by <a href={CREATOR_URL} className="underline decoration-rule underline-offset-4 hover:text-ink">{CREATOR_NAME}</a> · © 2026 · Open source under <Link href="/license" className="underline decoration-rule underline-offset-4 hover:text-ink">MIT</Link>.
+            Created by <a href={CREATOR_URL} className="underline decoration-rule underline-offset-4 hover:text-ink">{CREATOR_NAME}</a> · © 2026 · Open source under <Link href="/license" className="underline decoration-rule underline-offset-4 hover:text-ink">Apache-2.0</Link>.
           </p>
         </div>
         <nav aria-label="Footer" className="grid grid-cols-2 gap-x-10 gap-y-8 text-sm sm:grid-cols-3 md:col-span-7 md:justify-self-end">
@@ -35,7 +35,7 @@ export function Footer() {
           <div>
             <p className="font-medium text-ink">Legal</p>
             <ul className="mt-3 space-y-2 text-ink-2">
-              <li><Link href="/license" className="hover:text-ink">MIT License</Link></li>
+              <li><Link href="/license" className="hover:text-ink">Apache-2.0 License</Link></li>
               <li><Link href="/privacy" className="hover:text-ink">Privacy</Link></li>
             </ul>
           </div>

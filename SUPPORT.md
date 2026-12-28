@@ -1,6 +1,6 @@
 # Support and sustainability
 
-Gridbolt is free and open source under the **MIT License**, created and maintained by [Rudresh Narwal](https://github.com/RudreshNarwal). Every database engine, the local MCP firewall, adversarial guard, BYOK/Ollama AI, staged edits, SSH tunnels, and unlimited tabs/connections are free forever.
+Gridbolt is free and open source under the **Apache License 2.0**, created and maintained by [Rudresh Narwal](https://github.com/RudreshNarwal). Every database engine, the local MCP firewall, adversarial guard, BYOK/Ollama AI, staged edits, SSH tunnels, and unlimited tabs/connections are free forever.
 
 ## Get help
 
@@ -10,4 +10,4 @@ Gridbolt is free and open source under the **MIT License**, created and maintain
 
 ## Sponsorship & future team tier
 
-Optional sponsorship (GitHub Sponsors once activated) supports maintenance without gating any desktop feature. If organizations later ask for centralized team governance — encrypted connection vaults, shared PII redaction policies, immutable SOC2 audit export, and SSO/RBAC — that will be explored separately on top of the MIT desktop workbench.
+Optional sponsorship (GitHub Sponsors once activated) supports maintenance without gating any desktop feature. If organizations later ask for centralized team governance — encrypted connection vaults, shared PII redaction policies, immutable SOC2 audit export, and SSO/RBAC — that will be explored separately on top of the Apache-2.0 desktop workbench.

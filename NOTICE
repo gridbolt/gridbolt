@@ -1,6 +1,7 @@
 Gridbolt
-Copyright (c) 2026 Rudresh Narwal
+Copyright 2026 Rudresh Narwal
 
-Gridbolt-owned application code: MIT License. See LICENSE.
+This product includes software developed by Rudresh Narwal (https://github.com/RudreshNarwal).
+Gridbolt-owned application code: Apache License, Version 2.0 (Apache-2.0). See LICENSE.
 Third-party material retains its existing licenses and notices; see LICENSE-EXCEPTIONS.md.
-Previously published releases (including earlier TableIQ tags under Apache-2.0 and AGPL-3.0-only) retain their original permissions for those tags.
+Previously published releases (including earlier preview tags under MIT and AGPL-3.0-only) retain their original permissions for those tags.
